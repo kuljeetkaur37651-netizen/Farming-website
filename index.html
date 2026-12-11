@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Farming - Agriculture information, crop guides, weather, farming calculators and market prices.">
+    <title>AgriGrow | Smart Farming Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">🌱 Agri<span>Grow</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#crops">Crops</a></li>
+            <li><a href="#tools">Tools</a></li>
+            <li><a href="#weather">Weather</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content container">
+        <span class="tagline">WELCOME TO THE FUTURE OF FARMING</span>
+        <h1>Grow Better.<br><span>Farm Smarter.</span></h1>
+        <p>
+            Discover modern agricultural solutions, crop information,
+            farming tools and smart technology to improve your harvest.
+        </p>
+        <div class="hero-buttons">
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+            <a href="#about" class="btn btn-outline">Learn More</a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section container" id="about">
+    <div class="section-grid">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900"
+                 alt="Green agricultural farm" loading="lazy">
+        </div>
+        <div class="about-content">
+            <span class="subtitle">ABOUT AGRIGROW</span>
+            <h2>Helping Farmers Build a Better Future</h2>
+            <p>
+                Agriculture is the foundation of our society.
+                Our mission is to help farmers access useful knowledge,
+                modern farming techniques and digital tools.
+            </p>
+            <div class="stats">
+                <div><h3>100+</h3><p>Crop Guides</p></div>
+                <div><h3>20+</h3><p>Farm Tools</p></div>
+                <div><h3>24/7</h3><p>Online Access</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="section light-bg" id="services">
+    <div class="container">
+        <div class="section-heading">
+            <span class="subtitle">WHAT WE OFFER</span>
+            <h2>Our Farming Services</h2>
+            <p>Useful digital solutions for modern agriculture.</p>
+        </div>
+
+        <div class="card-grid">
+            <article class="service-card">
+                <div class="card-icon">🌾</div>
+                <h3>Crop Information</h3>
+                <p>Explore crop varieties, growing seasons and cultivation guides.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="card-icon">🌦️</div>
+                <h3>Weather Updates</h3>
+                <p>Check local weather conditions and forecasts for farm planning.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="card-icon">🧪</div>
+                <h3>Fertilizer Guide</h3>
+                <p>Learn about nutrients, fertilizers and soil management.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="card-icon">💰</div>
+                <h3>Market Prices</h3>
+                <p>Explore agricultural commodity prices and market information.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="card-icon">🚜</div>
+                <h3>Modern Technology</h3>
+                <p>Discover modern machinery and smart farming techniques.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="card-icon">📊</div>
+                <h3>Farm Calculators</h3>
+                <p>Calculate seed requirements, fertilizer quantities and profits.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- CROPS SECTION -->
+<section class="section container" id="crops">
+    <div class="section-heading">
+        <span class="subtitle">EXPLORE AGRICULTURE</span>
+        <h2>Popular Crops</h2>
+        <p>Discover important crops and their basic growing information.</p>
+    </div>
+
+    <div class="crop-search">
+        <input type="search" id="cropSearch" placeholder="Search crops...">
+    </div>
+
+    <div class="card-grid" id="cropGrid">
+        <article class="crop-card" data-name="wheat">
+            <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=700" alt="Wheat field" loading="lazy">
+            <div class="crop-info">
+                <h3>🌾 Wheat</h3>
+                <p>Season: Rabi</p>
+                <p>Suitable for cool growing conditions.</p>
+                <a href="#contact">Learn More →</a>
+            </div>
+        </article>
+
+        <article class="crop-card" data-name="rice paddy">
+            <img src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?w=700" alt="Rice crop" loading="lazy">
+            <div class="crop-info">
+                <h3>🌱 Rice</h3>
+                <p>Season: Kharif</p>
+                <p>Requires suitable water and temperature conditions.</p>
+                <a href="#contact">Learn More →</a>
+            </div>
+        </article>
+
+        <article class="crop-card" data-name="maize corn">
+            <img src="https://images.unsplash.com/photo-1601593768797-7d7d7d6d4f65?w=700" alt="Maize crop" loading="lazy">
+            <div class="crop-info">
+                <h3>🌽 Maize</h3>
+                <p>Season: Mainly Kharif</p>
+                <p>Important food, feed and industrial crop.</p>
+                <a href="#contact">Learn More →</a>
+            </div>
+        </article>
+
+        <article class="crop-card" data-name="cotton">
+            <img src="https://images.unsplash.com/photo-1598632231758-7f7c2f8e6d6d?w=700" alt="Cotton crop" loading="lazy">
+            <div class="crop-info">
+                <h3>☁️ Cotton</h3>
+                <p>Season: Kharif</p>
+                <p>An important fibre crop.</p>
+                <a href="#contact">Learn More →</a>
+            </div>
+        </article>
+    </div>
+    <p id="noCrops" class="hidden">No matching crops found.</p>
+</section>
+
+<!-- FARMING CALCULATORS -->
+<section class="section light-bg" id="tools">
+    <div class="container">
+        <div class="section-heading">
+            <span class="subtitle">SMART FARMING TOOLS</span>
+            <h2>Farming Calculators</h2>
+            <p>Estimate your farming requirements quickly.</p>
+        </div>
+
+        <div class="calculator-grid">
+            <div class="calculator-card">
+                <h3>🌱 Seed Calculator</h3>
+                <label for="land">Land Area (acres)</label>
+                <input type="number" id="land" min="0" step="any" placeholder="Enter land area">
+                <label for="seedRate">Seed Rate (kg/acre)</label>
+                <input type="number" id="seedRate" min="0" step="any" placeholder="Enter seed rate">
+                <button class="btn btn-primary" id="seedButton">Calculate Seeds</button>
+                <p class="result" id="seedResult" aria-live="polite"></p>
+            </div>
+
+            <div class="calculator-card">
+                <h3>🧪 Fertilizer Calculator</h3>
+                <label for="fertLand">Land Area (acres)</label>
+                <input type="number" id="fertLand" min="0" step="any" placeholder="Enter land area">
+                <label for="fertRate">Fertilizer Rate (kg/acre)</label>
+                <input type="number" id="fertRate" min="0" step="any" placeholder="Enter fertilizer rate">
+                <button class="btn btn-primary" id="fertButton">Calculate Fertilizer</button>
+                <p class="result" id="fertResult" aria-live="polite"></p>
+            </div>
+
+            <div class="calculator-card">
+                <h3>💰 Profit Calculator</h3>
+                <label for="income">Total Income (₹)</label>
+                <input type="number" id="income" min="0" step="any" placeholder="Enter income">
+                <label for="expense">Total Expenses (₹)</label>
+                <input type="number" id="expense" min="0" step="any" placeholder="Enter expenses">
+                <button class="btn btn-primary" id="profitButton">Calculate Profit</button>
+                <p class="result" id="profitResult" aria-live="polite"></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WEATHER SECTION -->
+<section class="section container" id="weather">
+    <div class="section-heading">
+        <span class="subtitle">WEATHER INFORMATION</span>
+        <h2>Check Your Local Weather</h2>
+        <p>Get current weather conditions for your farming location.</p>
+    </div>
+
+    <div class="weather-card">
+        <form id="weatherForm">
+            <input type="text" id="cityInput" placeholder="Enter city name" required>
+            <button class="btn btn-primary" type="submit">Check Weather</button>
+        </form>
+        <div id="weatherResult" class="weather-result" aria-live="polite">
+            <p>Enter a city to view weather information.</p>
+        </div>
+    </div>
+</section>
+
+<!-- MARKET SECTION -->
+<section class="section light-bg" id="market">
+    <div class="container">
+        <div class="section-heading">
+            <span class="subtitle">AGRICULTURAL MARKET</span>
+            <h2>Crop Market Information</h2>
+            <p>Example prices for website demonstration only.</p>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Crop</th>
+                        <th>Market</th>
+                        <th>Price (₹/Quintal)</th>
+                        <th>Price Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Wheat</td><td>Example Market</td><td>2,425</td><td>Sample</td></tr>
+                    <tr><td>Rice</td><td>Example Market</td><td>3,100</td><td>Sample</td></tr>
+                    <tr><td>Maize</td><td>Example Market</td><td>2,225</td><td>Sample</td></tr>
+                    <tr><td>Cotton</td><td>Example Market</td><td>7,000</td><td>Sample</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="disclaimer">These are illustrative values, not live mandi prices. Verify current rates with an official market source.</p>
+    </div>
+</section>
+
+<!-- FARMING TIPS -->
+<section class="section container" id="tips">
+    <div class="section-heading">
+        <span class="subtitle">LEARN AND GROW</span>
+        <h2>Latest Farming Tips</h2>
+    </div>
+
+    <div class="card-grid">
+        <article class="tip-card">
+            <div class="tip-icon">🌿</div>
+            <h3>Improve Soil Health</h3>
+            <p>Use soil testing and suitable organic matter to improve soil management.</p>
+        </article>
+        <article class="tip-card">
+            <div class="tip-icon">💧</div>
+            <h3>Save Water</h3>
+            <p>Consider drip irrigation and efficient watering schedules where appropriate.</p>
+        </article>
+        <article class="tip-card">
+            <div class="tip-icon">🔍</div>
+            <h3>Monitor Crop Health</h3>
+            <p>Inspect crops regularly for pests, diseases and nutrient deficiencies.</p>
+        </article>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section light-bg" id="contact">
+    <div class="container">
+        <div class="section-heading">
+            <span class="subtitle">GET IN TOUCH</span>
+            <h2>Contact Our Team</h2>
+            <p>Send us your questions or suggestions.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+            <div class="form-row">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+            </div>
+            <input type="text" id="subject" placeholder="Subject" required>
+            <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p id="contactStatus" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-content">
+        <div>
+            <a href="#home" class="logo">🌱 Agri<span>Grow</span></a>
+            <p>Growing a greener and smarter future.</p>
+        </div>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© <span id="year"></span> AgriGrow. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<button id="topButton" class="top-button" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
